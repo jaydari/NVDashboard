@@ -1,0 +1,13 @@
+node_modules
+frontend/node_modules
+frontend/.vite
+frontend/dist
+**/.DS_Store
+**/__pycache__
+**/*.pyc
+.env
+.vscode
+.idea
+.git
+.gitignore
+**/.cache
